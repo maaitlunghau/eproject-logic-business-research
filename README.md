@@ -110,7 +110,7 @@ Hệ thống có **2 vai trò chính**, được quản lý thống nhất qua m
 
 **Công thức tính giá:**
 ```
-MRP = (Gold_Wt × Live_Gold_Rate) + Σ Diamond_Amt + Σ Stone_Amt + Making_Charges + Wastage
+MRP = (Khối lượng vàng × Giá vàng hiện tại) + Giá kim cương + Giá đá quý + Phí gia công + Thuế/Hao hụt
 ```
 
 ---
