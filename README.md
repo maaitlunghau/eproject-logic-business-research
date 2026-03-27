@@ -13,7 +13,7 @@
 > **Học kỳ:** HK3  
 > **Phiên bản:** v1.0  
 > **Ngày soạn:** 27/03/2026  
-> **Người soạn:** *(Tên Leader)*  
+> **Người soạn:** *Mai Trung Hậu*  
 > **Công nghệ:** ASP.NET Web API · Next.js · MySQL · Redis · Docker · Cloud
 
 ---
